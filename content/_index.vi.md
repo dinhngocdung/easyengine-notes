@@ -9,7 +9,7 @@ layout: hextra-home
 {{< /hextra/hero-badge >}}
 
 {{< hextra/hero-container
-  image="/images/easyeengine-docker-gray.svg"
+  image="/images/easyeengine-docker-gray-2026.svg"
   imageClass="hx-block hx-overflow-hidden"
   imageWidth="700" imageHeight="400"
   imageTitle="AXIVO"
